@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+data/*.db
+data/long_term/*.json
+logs/*.jsonl
+evaluation/results/*.md
+.venv/

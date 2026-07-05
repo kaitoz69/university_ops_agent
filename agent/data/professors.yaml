@@ -1,0 +1,42 @@
+professors:
+  - id: prof-001
+    name: Dr. Aoude
+    department: Computer Engineering
+    office: ENG-214
+    office_hours:
+      - day: Monday
+        start: "14:00"
+        end: "16:00"
+      - day: Wednesday
+        start: "10:00"
+        end: "12:00"
+  - id: prof-002
+    name: Dr. Haddad
+    department: Computer Science
+    office: SCI-108
+    office_hours:
+      - day: Tuesday
+        start: "09:00"
+        end: "11:00"
+      - day: Thursday
+        start: "13:00"
+        end: "15:00"
+  - id: prof-003
+    name: Dr. Nassif
+    department: Mathematics
+    office: MTH-050
+    office_hours:
+      - day: Monday
+        start: "10:00"
+        end: "12:00"
+      - day: Friday
+        start: "09:00"
+        end: "10:30"
+  - id: prof-004
+    name: Dr. Khalil
+    department: Business
+    office: BUS-301
+    office_hours:
+      - day: Wednesday
+        start: "13:00"
+        end: "15:00"

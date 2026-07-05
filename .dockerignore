@@ -1,0 +1,11 @@
+.venv
+__pycache__
+*.pyc
+.env
+data/*.db
+data/long_term/*.json
+logs/*.jsonl
+.git
+.pytest_cache
+tests
+evaluation/results

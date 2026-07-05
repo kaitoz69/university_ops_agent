@@ -1,0 +1,19 @@
+registration:
+  add_drop_deadline: "2026-09-12"
+  late_registration_fee_usd: 50
+  min_credits_full_time: 12
+
+exams:
+  final_exam_window: "2026-12-08 to 2026-12-19"
+  min_gap_between_exams_hours: 3
+  max_exams_per_day: 2
+  conflict_resolution_contact: "Office of the Registrar"
+
+office_hours:
+  booking_window_days_ahead: 14
+  min_booking_duration_minutes: 15
+  max_booking_duration_minutes: 30
+
+support:
+  escalation_contact: "studentsupport@example.edu"
+  escalation_hours: "Mon-Fri 9:00-17:00"

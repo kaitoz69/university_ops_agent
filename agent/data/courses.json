@@ -1,0 +1,73 @@
+{
+  "courses": [
+    {
+      "course_id": "CSE301",
+      "name": "Software Engineering",
+      "department": "Computer Science",
+      "instructor_id": "prof-002",
+      "credits": 3,
+      "room_id": "LEC-101",
+      "meeting_times": [
+        {"day": "Monday", "start": "09:00", "end": "10:30"},
+        {"day": "Wednesday", "start": "09:00", "end": "10:30"}
+      ]
+    },
+    {
+      "course_id": "ECE410",
+      "name": "Embedded Systems",
+      "department": "Computer Engineering",
+      "instructor_id": "prof-001",
+      "credits": 4,
+      "room_id": "LAB-A1",
+      "meeting_times": [
+        {"day": "Tuesday", "start": "13:00", "end": "15:30"}
+      ]
+    },
+    {
+      "course_id": "MATH220",
+      "name": "Linear Algebra",
+      "department": "Mathematics",
+      "instructor_id": "prof-003",
+      "credits": 3,
+      "room_id": "LEC-201",
+      "meeting_times": [
+        {"day": "Monday", "start": "11:00", "end": "12:30"},
+        {"day": "Thursday", "start": "11:00", "end": "12:30"}
+      ]
+    },
+    {
+      "course_id": "BUS150",
+      "name": "Principles of Management",
+      "department": "Business",
+      "instructor_id": "prof-004",
+      "credits": 3,
+      "room_id": "SEM-201",
+      "meeting_times": [
+        {"day": "Wednesday", "start": "15:00", "end": "16:30"}
+      ]
+    },
+    {
+      "course_id": "CSE450",
+      "name": "Machine Learning",
+      "department": "Computer Science",
+      "instructor_id": "prof-002",
+      "credits": 3,
+      "room_id": "LEC-102",
+      "meeting_times": [
+        {"day": "Tuesday", "start": "09:00", "end": "10:30"},
+        {"day": "Thursday", "start": "09:00", "end": "10:30"}
+      ]
+    },
+    {
+      "course_id": "ECE330",
+      "name": "Digital Signal Processing",
+      "department": "Computer Engineering",
+      "instructor_id": "prof-001",
+      "credits": 3,
+      "room_id": "LEC-201",
+      "meeting_times": [
+        {"day": "Friday", "start": "10:30", "end": "13:00"}
+      ]
+    }
+  ]
+}

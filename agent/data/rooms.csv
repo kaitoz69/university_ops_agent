@@ -1,0 +1,7 @@
+room_id,building,capacity,equipment
+LEC-101,Science Building,120,projector;whiteboard
+LEC-102,Science Building,80,projector
+LEC-201,Engineering Building,60,projector;whiteboard
+LAB-A1,Engineering Building,30,computers;projector
+SEM-201,Business Building,40,whiteboard
+LAB-B2,Science Building,25,lab_benches;fume_hood
